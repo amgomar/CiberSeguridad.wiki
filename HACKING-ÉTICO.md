@@ -48,7 +48,7 @@ Las herramientas y métodos comunes de reconocimiento pasivo incluyen lo siguien
 * **Recon-ng -->** Recon-ng es un marco OSINT que es similar al marco de explotación Metasploit o el Social-Engineering Tooklit (SET). Si consta de una serie de módulos que se pueden ejecutar en sus propios espacios de trabajo. Los módulos se pueden configurar para ejecutarse con configuraciones de opciones que son específicas del módulo. Esto simplifica la ejecución de Recon-ng en la línea de comandos porque las opciones para los módulos se establecen de forma independiente dentro del espacio de trabajo. Cuando ejecuta el módulo, utiliza esta configuración para realizar sus búsquedas.
 
 Como su nombre indica, Recon-ng se utiliza para realizar una amplia gama de actividades de reconocimiento en diferentes configuraciones que usted proporciona. Algunos módulos están disponibles con la instalación de Kali y otros están disponibles para su descarga e instalación en el mercado de módulos Recon-ng.
--  recurso web https://www.nosolohacking.info/recon-ng-parte4-administrando-api-keys/
+Mas info --> https://www.nosolohacking.info/recon-ng-parte4-administrando-api-keys/
 
 * **Eavesdropping**
 * **https://osintframework.com/**
